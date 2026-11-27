@@ -1,38 +1,45 @@
 {
-    "name": "evang/argon-light",
-    "description": "A light theme for Webtrees based on Argon Design System",
-    "homepage": "https://github.com/06Games/Webtrees-ArgonLight",
-    "readme": "./README.md",
-    "license": "ISC",
-    "type": "webtrees-module",
-    "keywords": [
-        "webtrees",
-        "theme"
-    ],
-    "authors": [
-        {
-            "name": "Evan Galli",
-            "role": "Developer",
-            "homepage": "https://github.com/06Games"
-        },
-        {
-            "name": "jchue",
-            "role": "Initial Developer",
-            "homepage": "https://github.com/jchue"
-        }
-    ],
-    "autoload": {
-        "psr-4": {
-            "EvanG\\Themes\\Argon\\": ""
-        }
+  "name": "evang/argon-light",
+  "description": "A light theme for Webtrees based on Argon Design System",
+  "homepage": "https://github.com/06Games/Webtrees-ArgonLight",
+  "readme": "./README.md",
+  "license": "ISC",
+  "type": "webtrees-module",
+  "keywords": [
+    "webtrees",
+    "theme"
+  ],
+  "authors": [
+    {
+      "name": "Evan Galli",
+      "role": "Developer",
+      "homepage": "https://github.com/06Games"
     },
-
-    "config": {
-        "preferred-install": {
-            "fisharebest/webtrees": "source"
-        }
-    },
-    "require-dev": {
-        "fisharebest/webtrees": "^2.2"
+    {
+      "name": "jchue",
+      "role": "Initial Developer",
+      "homepage": "https://github.com/jchue"
     }
+  ],
+  "autoload": {
+    "psr-4": {
+      "EvanG\\Themes\\Argon\\": ""
+    }
+  },
+  "config": {
+    "preferred-install": {
+      "fisharebest/webtrees": "source"
+    },
+    "policy": {
+      "advisories": {
+        "block": false
+      }
+    }
+  },
+  "require-dev": {
+    "fisharebest/webtrees": "^2.2"
+  },
+  "conflict": {
+    "fisharebest/webtrees": "<2.2 || >= 2.3.0"
+  }
 }
