@@ -25,9 +25,9 @@ export default defineConfig(({ command, mode }) => {
             },
             rollupOptions: {
                 input: {
-                    'theme': path.resolve(__dirname, 'src/scss/main.scss'),
-                    'fonts': path.resolve(__dirname, 'src/scss/fonts.scss'),
-                    'imports': path.resolve(__dirname, 'src/css/imports.css'),
+                    'theme': path.resolve(import.meta.dirname, 'src/scss/main.scss'),
+                    'fonts': path.resolve(import.meta.dirname, 'src/scss/fonts.scss'),
+                    'imports': path.resolve(import.meta.dirname, 'src/css/imports.css'),
                 },
                 output: {
                     entryFileNames: `js/[name].js`,
